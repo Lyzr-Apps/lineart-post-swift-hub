@@ -1,0 +1,54 @@
+{
+  "agent_name": "LinkedIn Copy Agent",
+  "agent_id": "698c08d2119e6354c3ba6526",
+  "agent_purpose": "assistant",
+  "description": "Generates professional LinkedIn posts with hooks, body copy, CTAs, and hashtags on customer service and AI transformation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "post_text": "string",
+        "hashtags": "string",
+        "character_count": "number"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample LinkedIn post encouraging professionals to embrace continuous learning.",
+      "data": {
+        "post_text": "Are you investing in yourself as much as you invest in your work?\n\nIn today\u2019s ever-changing landscape, continuous learning isn\u2019t just a nice-to-have\u2014it\u2019s essential for career growth. The best professionals never stop seeking knowledge, whether it\u2019s mastering a new tool, attending a webinar, or learning from colleagues\u2019 experiences.\n\nI recently committed to dedicating just 20 minutes a day to upskilling\u2014and the results have been incredible! Not only have I unlocked new opportunities, but my confidence and problem-solving skills have grown, too.\n\nHow are you keeping your skills sharp? Share your favorite way to learn below!\n\n#ContinuousLearning #CareerDevelopment #ProfessionalGrowth",
+        "hashtags": "#ContinuousLearning #CareerDevelopment #ProfessionalGrowth",
+        "character_count": 675
+      }
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Copy Agent",
+      "timestamp": "2024-06-12T14:48:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:44:40.499155",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample LinkedIn post encouraging professionals to embrace continuous learning.",
+      "data": {
+        "post_text": "Are you investing in yourself as much as you invest in your work?\n\nIn today\u2019s ever-changing landscape, continuous learning isn\u2019t just a nice-to-have\u2014it\u2019s essential for career growth. The best professionals never stop seeking knowledge, whether it\u2019s mastering a new tool, attending a webinar, or learning from colleagues\u2019 experiences.\n\nI recently committed to dedicating just 20 minutes a day to upskilling\u2014and the results have been incredible! Not only have I unlocked new opportunities, but my confidence and problem-solving skills have grown, too.\n\nHow are you keeping your skills sharp? Share your favorite way to learn below!\n\n#ContinuousLearning #CareerDevelopment #ProfessionalGrowth",
+        "hashtags": "#ContinuousLearning #CareerDevelopment #ProfessionalGrowth",
+        "character_count": 675
+      }
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Copy Agent",
+      "timestamp": "2024-06-12T14:48:00Z"
+    }
+  }
+}

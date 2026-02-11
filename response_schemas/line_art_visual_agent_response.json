@@ -1,0 +1,43 @@
+{
+  "agent_name": "Line Art Visual Agent",
+  "agent_id": "698c08e6b9de56aec2b46d95",
+  "agent_purpose": "assistant",
+  "description": "Generates abstract line art illustrations representing AI and technology connections, returns image reference and description",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Line Art Visual Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Of course! Please provide a topic or theme, and specify a preferred style if you have one (Abstract Lines, Figurative, Geometric Minimal, or Hand-drawn). \n\nFor example: \u201cCreate a line art illustration about teamwork in the Geometric Minimal style.\u201d\n\nOnce you do, I\u2019ll generate a sophisticated, minimalist line art illustration concept that visually captures the essence of your topic in a LinkedIn-appropriate manner. Let me know your preferences!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

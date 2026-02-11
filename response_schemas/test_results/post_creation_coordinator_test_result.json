@@ -1,0 +1,26 @@
+{
+  "agent_name": "Post Creation Coordinator",
+  "agent_id": "698c08fc7555c8747a893004",
+  "test_message": "The importance of continuous learning in tech careers",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-11T04:45:53.249506",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "A complete LinkedIn post package that highlights the importance of continuous learning in tech careers with actionable advice and a matching modern, minimalist line art visual depicting growth through learning.",
+      "data": {
+        "post_text": "In tech, the only constant is change.\n\nToday's breakthrough can be tomorrow's baseline. Whether it's AI advancements, new frameworks, or evolving best practices, staying updated isn't optional\u2014it's essential.\n\nHow can you prioritize continuous learning?\n- Dedicate time each week for upskilling (even just 15 minutes daily adds up)\n- Attend webinars or tech meetups\n- Follow thought leaders and industry updates\n- Contribute to open source or side projects\n\nEmbracing lifelong learning keeps your skills sharp, opens doors to new opportunities, and ensures your career evolves with the industry.\n\nAsk yourself: What will you learn next?\n\nLet's inspire each other\u2014share your go-to learning resources or recent \"aha!\" moments below!\n\n#ContinuousLearning #TechCareers #CareerGrowth #LearningCulture #StayCurious",
+        "hashtags": "#ContinuousLearning #TechCareers #CareerGrowth #LearningCulture #StayCurious",
+        "visual_theme": "Minimalist line art illustration: a stylized figure climbs a staircase of books, with digital nodes and circuits in the background\u2014representing continuous learning and tech growth mindset.",
+        "image_url": "https://url-shortner.studio.lyzr.ai/2d758c77"
+      }
+    },
+    "metadata": {
+      "agent_name": "Post Creation Coordinator",
+      "timestamp": "2024-06-16T10:25:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"A complete LinkedIn post package that highlights the importance of continuous learning in tech careers with actionable advice and a matching modern, minimalist line art visual depicting growth through learning.\",\n    \"data\": {\n      \"post_text\": \"In tech, the only constant is change.\\n\\nToday's breakthrough can be tomorrow's baseline. Whether it's AI advancements, new frameworks, or evolving best practices, staying updated isn't optional\u2014it's essential.\\n\\nHow can you prioritize continuous learning?\\n- Dedicate time each week for upskilling (even just 15 minutes daily adds up)\\n- Attend webinars or tech meetups\\n- Follow thought leaders and industry updates\\n- Contribute to open source or side projects\\n\\nEmbracing lifelong learning keeps your skills sharp, opens doors to new opportunities, and ensures your career evolves with the industry.\\n\\nAsk yourself: What will you learn next?\\n\\nLet's inspire each other\u2014share your go-to learning resources or recent \\\"aha!\\\" moments below!\\n\\n#ContinuousLearning #TechCareers #CareerGrowth #LearningCulture #StayCurious\",\n      \"hashtags\": \"#ContinuousLearning #TechCareers #CareerGrowth #LearningCulture #StayCurious\",\n      \"visual_theme\": \"Minimalist line art illustration: a stylized figure climbs a staircase of books, with digital nodes and circuits in the background\u2014representing continuous learning and tech growth mindset.\",\n      \"image_url\": \"https://url-shortner.studio.lyzr.ai/2d758c77\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Post Creation Coordinator\",\n    \"timestamp\": \"2024-06-16T10:25:00Z\"\n  }\n}"
+}

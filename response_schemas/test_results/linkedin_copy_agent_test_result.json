@@ -1,0 +1,25 @@
+{
+  "agent_name": "LinkedIn Copy Agent",
+  "agent_id": "698c08d2119e6354c3ba6526",
+  "test_message": "How AI is transforming customer service in 2025",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-11T04:44:33.159296",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Engaging LinkedIn post on AI's transformative impact on customer service in 2025.",
+      "data": {
+        "post_text": "Ever imagined getting customer support that feels truly personal, seamless, and lightning fast?\n\nIn 2025, AI is redefining customer service\u2014and it\u2019s much more than chatbots. Today\u2019s AI-driven platforms analyze sentiment in real-time, provide proactive solutions before you even ask, and learn from every interaction to get even better.\n\nThe impact? Higher satisfaction, reduced resolution times, and empowered agents who spend more time solving complex problems rather than answering repetitive queries. \n\nWe\u2019re entering an era where AI doesn\u2019t replace the human touch\u2014it enhances it, making every experience unique and memorable.\n\nAre you ready to embrace the new age of customer service?\n\nShare how AI has impacted your organization\u2019s approach or ambitions!",
+        "hashtags": "#AIinCustomerService #FutureOfCX #DigitalTransformation #CustomerExperience",
+        "character_count": 796
+      }
+    },
+    "metadata": {
+      "agent_name": "LinkedIn Copy Agent",
+      "timestamp": "2024-06-14T13:07:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Engaging LinkedIn post on AI's transformative impact on customer service in 2025.\",\n    \"data\": {\n      \"post_text\": \"Ever imagined getting customer support that feels truly personal, seamless, and lightning fast?\\n\\nIn 2025, AI is redefining customer service\u2014and it\u2019s much more than chatbots. Today\u2019s AI-driven platforms analyze sentiment in real-time, provide proactive solutions before you even ask, and learn from every interaction to get even better.\\n\\nThe impact? Higher satisfaction, reduced resolution times, and empowered agents who spend more time solving complex problems rather than answering repetitive queries. \\n\\nWe\u2019re entering an era where AI doesn\u2019t replace the human touch\u2014it enhances it, making every experience unique and memorable.\\n\\nAre you ready to embrace the new age of customer service?\\n\\nShare how AI has impacted your organization\u2019s approach or ambitions!\",\n      \"hashtags\": \"#AIinCustomerService #FutureOfCX #DigitalTransformation #CustomerExperience\",\n      \"character_count\": 796\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"LinkedIn Copy Agent\",\n    \"timestamp\": \"2024-06-14T13:07:00Z\"\n  }\n}"
+}

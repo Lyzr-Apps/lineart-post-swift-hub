@@ -1,0 +1,45 @@
+{
+  "workflow_type": "manager_subagent",
+  "agents": {
+    "manager": {
+      "agent_id": "698c08fc7555c8747a893004",
+      "name": "Post Creation Coordinator",
+      "role": "manager",
+      "managed_agents": [
+        "698c08d2119e6354c3ba6526",
+        "698c08e6b9de56aec2b46d95"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "698c08d2119e6354c3ba6526",
+        "name": "LinkedIn Copy Agent",
+        "role": "sub_agent",
+        "type": "text_generation"
+      },
+      {
+        "agent_id": "698c08e6b9de56aec2b46d95",
+        "name": "Line Art Visual Agent",
+        "role": "sub_agent",
+        "type": "image_generation",
+        "image_output_config": {
+          "model": "gemini/gemini-3-pro-image-preview",
+          "credential_id": "lyzr_google"
+        }
+      }
+    ]
+  },
+  "all_agent_ids": [
+    "698c08fc7555c8747a893004",
+    "698c08d2119e6354c3ba6526",
+    "698c08e6b9de56aec2b46d95"
+  ],
+  "workflow_nodes": [
+    "input_node",
+    "manager_agent",
+    "copy_agent",
+    "image_agent",
+    "output_node"
+  ],
+  "created_at": "2026-02-11T00:00:00Z"
+}

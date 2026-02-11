@@ -1,0 +1,57 @@
+{
+  "agent_name": "Post Creation Coordinator",
+  "agent_id": "698c08fc7555c8747a893004",
+  "agent_purpose": "assistant",
+  "description": "Manager agent that coordinates LinkedIn Copy Agent and Line Art Visual Agent to generate complete post packages with both copy and matching visual assets",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "post_text": "string",
+        "hashtags": "string",
+        "visual_theme": "string",
+        "image_url": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "No topic or message provided to coordinate LinkedIn post creation.",
+      "data": {
+        "post_text": "",
+        "hashtags": "",
+        "visual_theme": "",
+        "image_url": ""
+      }
+    },
+    "metadata": {
+      "agent_name": "Post Creation Coordinator",
+      "timestamp": "2024-06-14T18:31:23Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-11T04:45:57.723624",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "No topic or message provided to coordinate LinkedIn post creation.",
+      "data": {
+        "post_text": "",
+        "hashtags": "",
+        "visual_theme": "",
+        "image_url": ""
+      }
+    },
+    "metadata": {
+      "agent_name": "Post Creation Coordinator",
+      "timestamp": "2024-06-14T18:31:23Z"
+    }
+  }
+}
